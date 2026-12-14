@@ -1,0 +1,8 @@
+vtorch>=2.2.0
+transformers>=4.44.0
+accelerate>=0.30.0
+sentencepiece>=0.2.0
+scipy>=1.11.0
+sounddevice>=0.4.6
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0

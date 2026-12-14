@@ -1,0 +1,50 @@
+:root {
+  --color-bg: #16223d;
+  --color-bg-deep: #0f1830;
+  --color-surface: #22335a;
+  --color-surface-raised: #2a3d68;
+  --color-hairline: rgba(244, 239, 224, 0.12);
+  --color-gold: #f4b942;
+  --color-gold-soft: #f9d488;
+  --color-coral: #f2765f;
+  --color-coral-soft: #f7a394;
+  --color-mint: #7fd0a3;
+  --color-text: #f5efe0;
+  --color-text-dim: rgba(245, 239, 224, 0.68);
+  --color-text-faint: rgba(245, 239, 224, 0.42);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Nunito Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-page: 22px;
+  --radius-control: 12px;
+  --shadow-page: 0 30px 60px -20px rgba(6, 10, 24, 0.65), 0 0 0 1px rgba(244, 239, 224, 0.06);
+  --max-content: 62rem;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: radial-gradient(ellipse 120% 80% at 50% -10%, #21335e 0%, var(--color-bg) 45%, var(--color-bg-deep) 100%);
+  background-attachment: fixed;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+#root { min-height: 100vh; }
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; margin: 0; }
+p { line-height: 1.65; margin: 0 0 1em 0; }
+button { font-family: var(--font-body); cursor: pointer; }
+::selection { background: var(--color-gold); color: var(--color-bg-deep); }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
